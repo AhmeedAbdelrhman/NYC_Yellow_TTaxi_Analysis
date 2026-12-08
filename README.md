@@ -20,7 +20,7 @@ Analyzed 100K NYC taxi trips to find peak hours, pricing patterns, and traffic c
 - Worst hour is 4 AM - 5 AM
 
 ### 4. Distance vs Price
-![Distance](Relation_Between_Distance _and_Price.png)
+![Distance](Relation_Between_Distance_and_Price.png)
 - As distance increases, price increases
 - Average speed drops to 11 mph during rush hour
 - At night speed goes up to 20 mph because no traffic
