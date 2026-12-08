@@ -3,24 +3,24 @@
 Analyzed 100K NYC taxi trips to find peak hours, pricing patterns, and traffic congestion.
 
 ### 1. Total Trips & Peak Hours
-![Trips](Total Trips.png)
+![Trips](Total_Trips.png)
 - Peak hour is 6 PM, highest number of trips
 - Lowest trips at 4 AM
 - Friday and Saturday have the most trips
 
 ### 2. Average Fare
-![Avg Fare](AVG Fare.png)
+![Avg Fare](AVG_Fare.png)
 - Average fare is around $15 - $17
 - Fare increases at night because of longer trips
 - Short trips in Manhattan are cheaper
 
 ### 3. Best Hour to Drive
-![Best Hour](The Best Hour.png)
+![Best Hour](The_Best_Hour.png)
 - Best hour for drivers to make money is 6 PM - 8 PM
 - Worst hour is 4 AM - 5 AM
 
 ### 4. Distance vs Price
-![Distance](Relation Between Distance & Price.png)
+![Distance](Relation_Between-Distance_and_Price.png)
 - As distance increases, price increases
 - Average speed drops to 11 mph during rush hour
 - At night speed goes up to 20 mph because no traffic
